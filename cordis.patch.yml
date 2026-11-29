@@ -1,0 +1,4 @@
+# Official bundle layer: resolves by package name so the installed copy boots.
+- insert:
+    - id: dsh-plugin-bilingual-readme
+      name: dsh-plugin-bilingual-readme
